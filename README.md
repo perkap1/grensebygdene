@@ -1,3 +1,5 @@
 # Grensebygdene 3D
 
-Åpne GitHub Pages for å spille. Bruk mus og tastatur. Spillet trenger WebGL 2.
+## [Spill Grensebygdene 3D i nettleseren](https://perkap1.github.io/grensebygdene/)
+
+Bruk mus og tastatur. Spillet trenger WebGL 2.
